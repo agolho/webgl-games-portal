@@ -4,8 +4,9 @@ A web portal for the Stray Cat Tribe NFT community. Players connect a Solana wal
 the site checks whether the wallet holds a token from the collection, and holders
 unlock a library of Unity WebGL games with a live high-score leaderboard.
 
-The portal hosts four Unity WebGL games: **Speedy Paws**, **Kitty Kaboom**,
-**Fly Kitty!** and **Cubic Tangle**.
+Eight Unity WebGL games were made for the platform: six went live on the portal, and two more
+were held back for a planned public launch. This snapshot includes four of the builds:
+**Speedy Paws**, **Kitty Kaboom**, **Fly Kitty!** and **Cubic Tangle**.
 
 ## How it works
 
